@@ -120,12 +120,12 @@ First Leg,20,1 décembre 2026,,CHAMONIX - ANGLET,Regular Time,4-3,no,CHAMONIX
 First Leg,20,1 décembre 2026,,GRENOBLE - GAP,Extra Time,2-3,no,GAP
 First Leg,20,1 décembre 2026,,BORDEAUX - BRIANCON,Regular Time,6-4,no,BORDEAUX
 First Leg,20,1 décembre 2026,,ANGERS - AMIENS,Regular Time,4-2,no,ANGERS
-First Leg,21,4 décembre 2026,19:00,BRIANCON - MARSEILLE,,,yes,
-First Leg,21,4 décembre 2026,19:00,GAP - ANGERS,,,yes,
-First Leg,21,4 décembre 2026,19:15,GRENOBLE - ROUEN,,,yes,
-First Leg,21,4 décembre 2026,19:30,ANGLET - NICE,,,yes,
-First Leg,21,4 décembre 2026,19:30,CERGY - BORDEAUX,,,yes,
-First Leg,21,4 décembre 2026,19:30,AMIENS - CHAMONIX,,,yes,
+First Leg,21,4 décembre 2026,,BRIANCON - MARSEILLE,Regular Time,0-1,no,MARSEILLE
+First Leg,21,4 décembre 2026,,GAP - ANGERS,Regular Time,2-3,no,ANGERS
+First Leg,21,4 décembre 2026,,GRENOBLE - ROUEN,Extra Time,4-5,no,ROUEN
+First Leg,21,4 décembre 2026,,ANGLET - NICE,Regular Time,4-1,no,ANGLET
+First Leg,21,4 décembre 2026,,CERGY - BORDEAUX,Extra Time,4-5,no,BORDEAUX
+First Leg,21,4 décembre 2026,,AMIENS - CHAMONIX,Regular Time,1-4,no,CHAMONIX
 First Leg,17,6 décembre 2026,16:30,BRIANCON - ANGERS,,,yes,
 First Leg,15,6 décembre 2026,18:00,ANGLET - ROUEN,,,yes,
 First Leg,22,18 décembre 2026,19:00,NICE - AMIENS,,,yes,
@@ -152,7 +152,7 @@ Second Leg,25,28 décembre 2026,19:05,CHAMONIX - BRIANCON,,,yes,
 Second Leg,25,28 décembre 2026,19:15,GRENOBLE - CERGY,,,yes,
 Second Leg,25,28 décembre 2026,19:15,BORDEAUX - ANGLET,,,yes,
 Second Leg,25,28 décembre 2026,19:30,ANGERS - MARSEILLE,,,yes,
-Second Leg,26,30 décembre 2026,19:00,GAP - GRENOBLE,,,yes,
+Second Leg,26,30 décembre 2026,18:00,GAP - GRENOBLE,,,yes,
 Second Leg,26,30 décembre 2026,19:00,BRIANCON - BORDEAUX,,,yes,
 Second Leg,26,30 décembre 2026,19:15,AMIENS - CHAMONIX,,,yes,
 Second Leg,26,30 décembre 2026,19:15,MARSEILLE - NICE,,,yes,
