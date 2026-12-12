@@ -1,9 +1,9 @@
 rank,team,points,games_played,wins,overtime_wins,overtime_losses,losses,goals_for,goals_against
 1,Edmonton Oilers,50,34,18,5,4,7,128,96
 2,Vegas Golden Knights,44,33,16,3,6,8,116,99
-3,Anaheim Ducks,32,33,13,2,2,16,123,126
-4,Seattle Kraken,31,30,11,3,3,13,99,109
-5,San Jose Sharks,31,35,6,8,3,18,96,138
-6,Calgary Flames,30,33,13,1,2,17,85,117
-7,Los Angeles Kings,28,28,9,4,2,13,87,90
+3,San Jose Sharks,33,36,7,8,3,18,101,140
+4,Anaheim Ducks,32,33,13,2,2,16,123,126
+5,Seattle Kraken,31,30,11,3,3,13,99,109
+6,Calgary Flames,30,34,13,1,2,18,85,121
+7,Los Angeles Kings,28,29,9,4,2,14,89,95
 8,Vancouver Canucks,14,34,3,3,2,26,89,151
