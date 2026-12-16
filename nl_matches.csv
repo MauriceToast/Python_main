@@ -192,12 +192,12 @@ Second Leg,,5 décembre 2026,Terminé,Zurich - Langnau,Regular Time,1 - 5,no,Lan
 Second Leg,,6 décembre 2026,Terminé,Davos - Zurich,Regular Time,4 - 3,no,Davos
 Second Leg,,6 décembre 2026,Terminé,Fribourg - Ambri,Regular Time,4 - 3,no,Fribourg
 Second Leg,,6 décembre 2026,Terminé,Lugano - Kloten,Regular Time,5 - 1,no,Lugano
-Second Leg,,16 décembre 2026,19:45,Ambri - Ajoie,Regular Time,No Score,yes,
-Second Leg,,16 décembre 2026,19:45,Berne - Lugano,Regular Time,No Score,yes,
-Second Leg,,16 décembre 2026,19:45,Davos - Langnau,Regular Time,No Score,yes,
-Second Leg,,16 décembre 2026,19:45,Geneve - Zurich,Regular Time,No Score,yes,
-Second Leg,,16 décembre 2026,19:45,Kloten - Rapperswil,Regular Time,No Score,yes,
-Second Leg,,16 décembre 2026,19:45,Zoug - Bienne,Regular Time,No Score,yes,
+Second Leg,,16 décembre 2026,LIVE,Ambri - Ajoie,Regular Time,2 - 3,no,Ajoie
+Second Leg,,16 décembre 2026,LIVE,Berne - Lugano,Regular Time,2 - 1,no,Berne
+Second Leg,,16 décembre 2026,LIVE,Davos - Langnau,Regular Time,1 - 4,no,Langnau
+Second Leg,,16 décembre 2026,LIVE,Geneve - Zurich,Regular Time,1 - 1,no,
+Second Leg,,16 décembre 2026,LIVE,Kloten - Rapperswil,Regular Time,1 - 2,no,Rapperswil
+Second Leg,,16 décembre 2026,LIVE,Zoug - Bienne,Regular Time,4 - 2,no,Zoug
 Second Leg,,18 décembre 2026,19:45,Ajoie - Kloten,Regular Time,No Score,yes,
 Second Leg,,18 décembre 2026,19:45,Bienne - Ambri,Regular Time,No Score,yes,
 Second Leg,,18 décembre 2026,19:45,Fribourg - Davos,Regular Time,No Score,yes,
@@ -225,7 +225,6 @@ Second Leg,,23 décembre 2026,19:45,Rapperswil - Zoug,Regular Time,No Score,yes,
 Second Leg,,23 décembre 2026,19:45,Lausanne - Ajoie,Regular Time,No Score,yes,
 Second Leg,,23 décembre 2026,19:45,Langnau - Lugano,Regular Time,No Score,yes,
 Second Leg,,23 décembre 2026,19:45,Zurich - Bienne,Regular Time,No Score,yes,
-Second Leg,,13 janvier 2027,19:45,Lausanne - Fribourg,Regular Time,No Score,yes,
 Second Leg,,2 janvier 2027,14:00,Geneve - Berne,Regular Time,No Score,yes,
 Second Leg,,2 janvier 2027,19:45,Ajoie - Davos,Regular Time,No Score,yes,
 Second Leg,,2 janvier 2027,19:45,Ambri - Lausanne,Regular Time,No Score,yes,
@@ -259,6 +258,7 @@ Second Leg,,9 janvier 2027,19:45,Zoug - Kloten,Regular Time,No Score,yes,
 Second Leg,,10 janvier 2027,14:00,Lausanne - Rapperswil,Regular Time,No Score,yes,
 Second Leg,,10 janvier 2027,15:45,Kloten - Davos,Regular Time,No Score,yes,
 Second Leg,,13 janvier 2027,19:45,Zoug - Bienne,Regular Time,No Score,yes,
+Second Leg,,13 janvier 2027,19:45,Lausanne - Fribourg,Regular Time,No Score,yes,
 Second Leg,,14 janvier 2027,20:00,Rapperswil - Zurich,Regular Time,No Score,yes,
 Second Leg,,15 janvier 2027,19:45,Ajoie - Bienne,Regular Time,No Score,yes,
 Second Leg,,15 janvier 2027,19:45,Fribourg - Zoug,Regular Time,No Score,yes,
