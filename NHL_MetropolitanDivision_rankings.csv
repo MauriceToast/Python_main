@@ -1,9 +1,9 @@
 rank,team,points,games_played,wins,overtime_wins,overtime_losses,losses,goals_for,goals_against
 1,Carolina Hurricanes,55,33,23,3,3,4,138,69
 2,New Jersey Devils,50,34,19,6,0,9,141,97
-3,New York Rangers,38,34,17,1,2,14,97,104
-4,New York Islanders,37,33,11,4,7,11,95,94
+3,New York Rangers,38,35,17,1,2,15,99,108
+4,New York Islanders,37,34,11,4,7,12,98,99
 5,Washington Capitals,36,31,16,2,0,13,115,103
-6,Pittsburgh Penguins,30,34,7,7,2,18,105,116
-7,Philadelphia Flyers,30,35,10,2,6,17,92,114
+6,Philadelphia Flyers,32,36,11,2,6,17,96,116
+7,Pittsburgh Penguins,30,34,7,7,2,18,105,116
 8,Columbus Blue Jackets,29,32,8,6,1,17,83,103
