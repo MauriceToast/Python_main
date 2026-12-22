@@ -132,7 +132,6 @@ First Leg,22,18 décembre 2026,,NICE - AMIENS,Regular Time,5-3,no,NICE
 First Leg,22,18 décembre 2026,,ROUEN - BRIANCON,Regular Time,4-3,no,ROUEN
 First Leg,22,18 décembre 2026,,CHAMONIX - GAP,Regular Time,6-1,no,CHAMONIX
 First Leg,22,18 décembre 2026,,MARSEILLE - CERGY,Regular Time,6-3,no,MARSEILLE
-First Leg,22,18 décembre 2026,,BORDEAUX - ANGLET,Regular Time,0-0,no,Draw
 First Leg,22,18 décembre 2026,,ANGERS - GRENOBLE,Regular Time,2-8,no,GRENOBLE
 Second Leg,23,20 décembre 2026,,ANGERS - BRIANCON,Regular Time,7-3,no,ANGERS
 Second Leg,23,20 décembre 2026,,ROUEN - CERGY,Regular Time,6-2,no,ROUEN
@@ -257,6 +256,7 @@ Second Leg,43,26 février 2027,19:00,NICE - BRIANCON,,,yes,
 Second Leg,43,26 février 2027,19:05,CHAMONIX - ANGLET,,,yes,
 Second Leg,43,26 février 2027,19:30,GRENOBLE - MARSEILLE,,,yes,
 Second Leg,43,26 février 2027,19:30,ANGERS - AMIENS,,,yes,
+First Leg,22,28 février 2027,17:30,BORDEAUX - ANGLET,,,yes,
 Second Leg,44,2 mars 2027,19:00,BRIANCON - ANGERS,,,yes,
 Second Leg,44,2 mars 2027,19:15,AMIENS - GRENOBLE,,,yes,
 Second Leg,44,2 mars 2027,19:15,BORDEAUX - CHAMONIX,,,yes,
