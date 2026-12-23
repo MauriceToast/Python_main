@@ -1,9 +1,9 @@
 rank,team,points,games_played,wins,overtime_wins,overtime_losses,losses,goals_for,goals_against
-1,Minnesota Wild,55,38,21,3,7,7,132,98
+1,Minnesota Wild,55,39,21,3,7,8,135,107
 2,Colorado Avalanche,49,36,18,4,5,9,139,102
-3,Nashville Predators,45,36,15,4,7,10,118,108
-4,Utah Mammoth,45,39,14,6,5,14,124,130
-5,Dallas Stars,44,35,15,6,2,12,108,95
-6,St.Louis Blues,44,38,17,3,4,14,130,126
-7,Winnipeg Jets,41,38,14,4,5,15,118,121
+3,Dallas Stars,46,36,16,6,2,12,113,97
+4,Nashville Predators,46,37,15,4,8,10,120,111
+5,St.Louis Blues,46,39,17,4,4,14,132,127
+6,Utah Mammoth,45,39,14,6,5,14,124,130
+7,Winnipeg Jets,43,39,14,5,5,15,121,123
 8,Chicago Blackhawks,28,36,10,3,2,21,90,138
