@@ -1,9 +1,9 @@
 rank,team,points,games_played,wins,overtime_wins,overtime_losses,losses,goals_for,goals_against
 1,Ottawa Senators,53,40,21,3,5,11,128,108
-2,Florida Panthers,51,39,19,4,5,11,131,112
+2,Florida Panthers,53,40,19,5,5,11,135,115
 3,Montreal Canadiens,48,41,12,8,8,13,120,123
 4,Tampa Bay Lightning,46,40,17,3,6,14,122,126
-5,Buffalo Sabres,45,39,14,6,5,14,128,128
-6,Boston Bruins,43,39,16,5,1,17,132,122
+5,Buffalo Sabres,46,40,14,6,6,14,131,132
+6,Boston Bruins,43,40,16,5,1,18,133,126
 7,Detroit Red Wings,35,40,13,2,5,20,112,125
 8,Toronto Maple Leafs,33,41,11,2,7,21,115,138
